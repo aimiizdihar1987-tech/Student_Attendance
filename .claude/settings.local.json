@@ -1,0 +1,13 @@
+{
+  "permissions": {
+    "allow": [
+      "PowerShell(python -m venv venv)",
+      "PowerShell(& \".\\\\venv\\\\Scripts\\\\python.exe\" -m pip install --upgrade pip --quiet)",
+      "PowerShell(& \".\\\\venv\\\\Scripts\\\\python.exe\" --version)",
+      "PowerShell(if \\($?\\) { \"venv created\" })",
+      "PowerShell(if \\($?\\) { \"pip upgraded\" })",
+      "PowerShell(& \".\\\\venv\\\\Scripts\\\\python.exe\" -c \"import streamlit, speech_recognition, pyaudio, pandas, dotenv, rapidfuzz; print\\('all imports OK'\\)\")",
+      "PowerShell(& \".\\\\venv\\\\Scripts\\\\python.exe\" -c \"from voice_engine import match_against_roster; roster={1:'Aisha Khan',2:'Rahul Sharma',5:'Sneha Reddy'}; r=match_against_roster\\('roll number five Sneha Reddy and number two Rahul', roster\\); print\\('rolls:', r.matched_roll_numbers\\); print\\('names:', r.matched_names\\)\")"
+    ]
+  }
+}

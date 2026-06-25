@@ -1,0 +1,6 @@
+streamlit==1.39.0
+SpeechRecognition==3.10.4
+PyAudio==0.2.14
+pandas==2.2.3
+python-dotenv==1.0.1
+rapidfuzz==3.10.1
